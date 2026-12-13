@@ -1,0 +1,61 @@
+scope,dataset,openml_id,classifier,position,method,mean_f1,mean_accuracy,mean_ap,method_count,scope_type
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,LR,1,LEAO,0.983096065701,0.983235567352,0.999554004716,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,LR,2,MCSMOTE,0.981619645124,0.981778367618,0.999537934186,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,LinearSVC,1,ADASYN,0.990421910528,0.990526874585,0.999613835197,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,LinearSVC,2,BorderlineSMOTE,0.990421910528,0.990526874585,0.999613835197,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,RF,1,LEAO,0.994104275269,0.994163238222,0.999986671998,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,banknote-authentication,1462,RF,2,SVMSMOTE,0.994101968186,0.994163238222,0.9999329212,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,LR,1,No resampling,0.80732374774,0.866666666667,0.968587216572,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,LR,2,LEAO,0.785754073513,0.825641025641,0.968795997078,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,LinearSVC,1,MoRO-G,0.806827380749,0.846153846154,0.970137781164,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,LinearSVC,2,MCSMOTE,0.805531108335,0.846153846154,0.973308528412,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,RF,1,ADASYN,0.896495728436,0.917948717949,0.982232367678,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,parkinsons,1488,RF,2,MoRO-G,0.889955103147,0.917948717949,0.985809744655,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,LR,1,VSSMOTE,0.973600619056,0.975423070952,0.993567252215,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,LR,2,MoRO-G,0.971757736608,0.973668684987,0.993723865432,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,LinearSVC,1,SMOTE+ENN,0.97147164962,0.973653159447,0.993872443335,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,LinearSVC,2,MCSMOTE,0.96797382652,0.970159913057,0.990087683024,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,RF,1,ADASYN,0.964785759191,0.966651141127,0.991137860865,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,wdbc,1510,RF,2,KWSMOTE-2025,0.960763579631,0.963095792579,0.989216814325,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,LR,1,No resampling,0.827805312225,0.851612903226,0.878960209477,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,LR,2,MoRO-G,0.8244214879,0.838709677419,0.869784078903,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,LinearSVC,1,No resampling,0.824037617355,0.845161290323,0.881728465738,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,LinearSVC,2,LEAO,0.822493533559,0.835483870968,0.885175817622,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,RF,1,KMeansSMOTE,0.826002565205,0.848387096774,0.866873907139,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,vertebra-column,1524,RF,2,SMOTE-IPF,0.825583440818,0.848387096774,0.862484938214,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,LR,1,MoRO-G,0.739983171314,0.757737034208,0.723354891164,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,LR,2,No resampling,0.73738374406,0.774696545285,0.723209636682,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,LinearSVC,1,MoRO-G,0.739088118502,0.757737034208,0.722644297293,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,LinearSVC,2,KMeansSMOTE,0.738902345377,0.761684067566,0.704156759876,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,RF,1,VSSMOTE,0.745124206944,0.762957304134,0.694554870754,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,diabetes,37,RF,2,RE-SMOTE-2024,0.741521571196,0.760393854512,0.693043745375,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,LR,1,GQEO,0.837895160806,0.840740740741,0.879738918253,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,LR,2,MCSMOTE,0.837695701258,0.840740740741,0.882722975,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,LinearSVC,1,ADASYN,0.838266721864,0.840740740741,0.874473937445,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,LinearSVC,2,LEAO,0.838189220627,0.840740740741,0.874764650702,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,RF,1,SMOTE+ENN,0.830723185585,0.833333333333,0.877756959731,17,6 binary datasets: 17 methods
+binary_18_old_plus_recent3_plus_sota4,heart-statlog,53,RF,2,SMOTE+Tomek,0.826921388222,0.82962962963,0.871128309037,17,6 binary datasets: 17 methods
+numeric_30_old_plus_sota4,page-blocks,30,LR,1,No resampling,0.787756013925,0.959438531467,0.850578735024,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,page-blocks,30,LR,2,MoRO-G,0.769585638846,0.940984030786,0.858212704316,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,page-blocks,30,LinearSVC,1,KMeansSMOTE,0.732544238495,0.948111659279,0.798863649882,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,page-blocks,30,LinearSVC,2,No resampling,0.716294812788,0.954686333926,0.815214588884,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,page-blocks,30,RF,1,No resampling,0.868270215003,0.974785504996,0.90092652181,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,page-blocks,30,RF,2,KMeansSMOTE,0.860858336323,0.974055245298,0.901816224148,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,LR,1,MoRO-G,0.840418079028,0.874778554779,0.88699246438,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,LR,2,SVMSMOTE,0.839266741032,0.871701631702,0.885078565692,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,LinearSVC,1,No resampling,0.855261574072,0.89020979021,0.863555515675,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,LinearSVC,2,SVMSMOTE,0.850131742796,0.880885780886,0.849741732461,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,RF,1,MoRO-G,0.859806882383,0.893006993007,0.874464526522,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,ecoli,40671,RF,2,KMeansSMOTE,0.853140512804,0.886853146853,0.895213319961,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,LR,1,BorderlineSMOTE,0.668046804676,0.630897009967,0.683782575845,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,LR,2,SVMSMOTE,0.666067942669,0.6357696567,0.683230333062,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,LinearSVC,1,LEAO,0.634648317457,0.593687707641,0.669973779626,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,LinearSVC,2,SMOTE,0.632140403202,0.579623477298,0.674247913031,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,RF,1,VSSMOTE,0.821595718941,0.822591362126,0.870928597863,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,glass,41,RF,2,LEAO,0.818949059496,0.822702104097,0.881354148698,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,LR,1,LEAO,0.790253992689,0.791973546815,0.853374855942,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,LR,2,VSSMOTE,0.790193174652,0.791987469544,0.851392526995,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,LinearSVC,1,SMOTE,0.789210121858,0.790790114863,0.822607097912,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,LinearSVC,2,ADASYN,0.788008095351,0.789620605639,0.822295479566,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,RF,1,ADASYN,0.750607948089,0.755321963105,0.826997859921,14,4 multiclass datasets: 14 methods
+numeric_30_old_plus_sota4,vehicle,54,RF,2,No resampling,0.750607948089,0.755321963105,0.826997859921,14,4 multiclass datasets: 14 methods

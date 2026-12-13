@@ -1,0 +1,74 @@
+\begin{table*}[!ht]
+\centering
+\caption{Top-2 methods among 17 applicable methods on binary numerical datasets and 14 on multiclass numerical datasets; UGO is excluded from this rank family.}
+\label{tbl_final_numeric_top2}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & Classifier & Rank & Method & Accuracy & F1-macro & AP \\
+\midrule
+page-blocks & LR & 1 & No resampling & 0.9594 & 0.7878 & 0.8506 \\
+page-blocks & LR & 2 & MoRO-G & 0.9410 & 0.7696 & 0.8582 \\
+page-blocks & LinearSVC & 1 & KMeansSMOTE & 0.9481 & 0.7325 & 0.7989 \\
+page-blocks & LinearSVC & 2 & No resampling & 0.9547 & 0.7163 & 0.8152 \\
+page-blocks & RF & 1 & No resampling & 0.9748 & 0.8683 & 0.9009 \\
+page-blocks & RF & 2 & KMeansSMOTE & 0.9741 & 0.8609 & 0.9018 \\
+diabetes & LR & 1 & MoRO-G & 0.7577 & 0.7400 & 0.7234 \\
+diabetes & LR & 2 & No resampling & 0.7747 & 0.7374 & 0.7232 \\
+diabetes & LinearSVC & 1 & MoRO-G & 0.7577 & 0.7391 & 0.7226 \\
+diabetes & LinearSVC & 2 & KMeansSMOTE & 0.7617 & 0.7389 & 0.7042 \\
+diabetes & RF & 1 & VSSMOTE & 0.7630 & 0.7451 & 0.6946 \\
+diabetes & RF & 2 & RE-SMOTE-2024 & 0.7604 & 0.7415 & 0.6930 \\
+glass & LR & 1 & BorderlineSMOTE & 0.6309 & 0.6680 & 0.6838 \\
+glass & LR & 2 & SVMSMOTE & 0.6358 & 0.6661 & 0.6832 \\
+glass & LinearSVC & 1 & LEAO & 0.5937 & 0.6346 & 0.6700 \\
+glass & LinearSVC & 2 & SMOTE & 0.5796 & 0.6321 & 0.6742 \\
+glass & RF & 1 & VSSMOTE & 0.8226 & 0.8216 & 0.8709 \\
+glass & RF & 2 & LEAO & 0.8227 & 0.8189 & 0.8814 \\
+heart-statlog & LR & 1 & GQEO & 0.8407 & 0.8379 & 0.8797 \\
+heart-statlog & LR & 2 & MCSMOTE & 0.8407 & 0.8377 & 0.8827 \\
+heart-statlog & LinearSVC & 1 & ADASYN & 0.8407 & 0.8383 & 0.8745 \\
+heart-statlog & LinearSVC & 2 & LEAO & 0.8407 & 0.8382 & 0.8748 \\
+heart-statlog & RF & 1 & SMOTE+ENN & 0.8333 & 0.8307 & 0.8778 \\
+heart-statlog & RF & 2 & SMOTE+Tomek & 0.8296 & 0.8269 & 0.8711 \\
+vehicle & LR & 1 & LEAO & 0.7920 & 0.7903 & 0.8534 \\
+vehicle & LR & 2 & VSSMOTE & 0.7920 & 0.7902 & 0.8514 \\
+vehicle & LinearSVC & 1 & SMOTE & 0.7908 & 0.7892 & 0.8226 \\
+vehicle & LinearSVC & 2 & ADASYN & 0.7896 & 0.7880 & 0.8223 \\
+vehicle & RF & 1 & ADASYN & 0.7553 & 0.7506 & 0.8270 \\
+vehicle & RF & 2 & No resampling & 0.7553 & 0.7506 & 0.8270 \\
+banknote-authentication & LR & 1 & LEAO & 0.9832 & 0.9831 & 0.9996 \\
+banknote-authentication & LR & 2 & MCSMOTE & 0.9818 & 0.9816 & 0.9995 \\
+banknote-authentication & LinearSVC & 1 & ADASYN & 0.9905 & 0.9904 & 0.9996 \\
+banknote-authentication & LinearSVC & 2 & BorderlineSMOTE & 0.9905 & 0.9904 & 0.9996 \\
+banknote-authentication & RF & 1 & LEAO & 0.9942 & 0.9941 & 1.0000 \\
+banknote-authentication & RF & 2 & SVMSMOTE & 0.9942 & 0.9941 & 0.9999 \\
+parkinsons & LR & 1 & No resampling & 0.8667 & 0.8073 & 0.9686 \\
+parkinsons & LR & 2 & LEAO & 0.8256 & 0.7858 & 0.9688 \\
+parkinsons & LinearSVC & 1 & MoRO-G & 0.8462 & 0.8068 & 0.9701 \\
+parkinsons & LinearSVC & 2 & MCSMOTE & 0.8462 & 0.8055 & 0.9733 \\
+parkinsons & RF & 1 & ADASYN & 0.9179 & 0.8965 & 0.9822 \\
+parkinsons & RF & 2 & MoRO-G & 0.9179 & 0.8900 & 0.9858 \\
+wdbc & LR & 1 & VSSMOTE & 0.9754 & 0.9736 & 0.9936 \\
+wdbc & LR & 2 & MoRO-G & 0.9737 & 0.9718 & 0.9937 \\
+wdbc & LinearSVC & 1 & SMOTE+ENN & 0.9737 & 0.9715 & 0.9939 \\
+wdbc & LinearSVC & 2 & MCSMOTE & 0.9702 & 0.9680 & 0.9901 \\
+wdbc & RF & 1 & ADASYN & 0.9667 & 0.9648 & 0.9911 \\
+wdbc & RF & 2 & KWSMOTE-2025 & 0.9631 & 0.9608 & 0.9892 \\
+vertebra-column & LR & 1 & No resampling & 0.8516 & 0.8278 & 0.8790 \\
+vertebra-column & LR & 2 & MoRO-G & 0.8387 & 0.8244 & 0.8698 \\
+vertebra-column & LinearSVC & 1 & No resampling & 0.8452 & 0.8240 & 0.8817 \\
+vertebra-column & LinearSVC & 2 & LEAO & 0.8355 & 0.8225 & 0.8852 \\
+vertebra-column & RF & 1 & KMeansSMOTE & 0.8484 & 0.8260 & 0.8669 \\
+vertebra-column & RF & 2 & SMOTE-IPF & 0.8484 & 0.8256 & 0.8625 \\
+ecoli & LR & 1 & MoRO-G & 0.8748 & 0.8404 & 0.8870 \\
+ecoli & LR & 2 & SVMSMOTE & 0.8717 & 0.8393 & 0.8851 \\
+ecoli & LinearSVC & 1 & No resampling & 0.8902 & 0.8553 & 0.8636 \\
+ecoli & LinearSVC & 2 & SVMSMOTE & 0.8809 & 0.8501 & 0.8497 \\
+ecoli & RF & 1 & MoRO-G & 0.8930 & 0.8598 & 0.8745 \\
+ecoli & RF & 2 & KMeansSMOTE & 0.8869 & 0.8531 & 0.8952 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

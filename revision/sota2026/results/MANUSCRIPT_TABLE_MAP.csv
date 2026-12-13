@@ -1,0 +1,17 @@
+section,latex_label,topic,integration_decision,source,new_sota_coverage
+Table 1,tbl_datasets,Dataset metadata,Retain dataset definitions; use revised classes/sample counts; no method rows,raw_inputs/MoRO_Experimental_Setup_Reviewer4_Tracked.tex,yes
+Table 2,tbl_dist_stats,Distributional Impact,Keep historical mixed table; add shared 50-fold numeric SOTA distribution,tables_csv/T02_T14_Numeric_Distribution_Boundary_Runtime_50folds.csv,yes; different measurement protocol
+Table 3,tbl_top2_mixed_full,Mixed Top-2,Historical only; SOTA methods were not tested on mixed features,tables_csv/T03_Mixed_Top2_Historical_Only.csv,no
+Table 4,tbl_top2_numeric,Numerical Top-2,"Reranked from matched full precision; 17 binary/14 multiclass methods, UGO separate",tables_csv/T04_Numeric_Top2_All_Applicable_30blocks.csv,yes
+Table 5,tbl_avg_ranking,Original 20-dataset global rank,Retain original scope; audit against raw historical rank report,tables_csv/T05_Legacy_20dataset_Average_Rank_From_Source.csv,not in 20-dataset scope
+Table 6,tbl_recent_methods,Binary 18-block average rank,"Replace comparison family with 17-method common scope, mark as recalculated",tables_csv/T07_T08_Scope_Methods_Performance_Stability.csv,yes
+Table 7,new label,Numeric 14-method global F1/Accuracy/AP,Full 30-block matched numerical performance,tables_csv/T07_T08_Scope_Methods_Performance_Stability.csv,yes
+Table 8,new label,UGO restricted global performance,Keep 12-block UGO/LR-RF separate,tables_csv/T07_T08_Scope_Methods_Performance_Stability.csv,separate
+Table 9,tbl_recent_pairwise,Binary 18-block pairwise tests,Regenerated with 17 methods; dataset and block-level p reported separately,tables_csv/T09_T11_All_Paired_Wilcoxon_Holm.csv,yes
+Table 10,new label,Numeric 30-block matched tests,Friedman and Wilcoxon-Holm at N=30 and N=10,tables_csv/T09_T11_All_Friedman.csv,yes
+Table 11,new label,UGO 12-block tests,"Paired Wilcoxon, N=12 and N=6",tables_csv/T09_T11_All_Paired_Wilcoxon_Holm.csv,separate
+Table 12,tbl_runtime,Sampler-only runtime,"Use 50-fold Stage5 diagnostic times for 5 methods, UGO separately; do not combine old seconds",tables_csv/T12_Runtime_Implementation_Level_Diagnostics.csv,implementation-level only
+Section 5.2,fig:figure1,Gate ablation,Gate-vs-no_gate for MoRO only; GQEO no_planarity / VSSMOTE k1=0 as sensitivity comparisons,tables_csv/T15_Sensitivity_All_Methods_Default_vs_Alternatives.csv,method-specific
+Section 5.7,sec:gate_behavior,Geometric risk,Comparative boundary proxy; not a classification error measure,tables_csv/T14_Boundary_Risk_Dataset_Pairwise.csv,yes
+Section 5.8,sec:stability,Stability and worst fold,Shared 5-fold descriptive stats for every applicable method,tables_csv/T07_T08_Scope_Methods_Performance_Stability.csv,yes
+Section 5.9,tbl:moro_sensitivity,Sensitivity,"Preserve MoRO G historical sensitivity, include 18 SOTA configurations",tables_csv/T15_Sensitivity_All_Methods_Default_vs_Alternatives.csv,"yes, exploratory"

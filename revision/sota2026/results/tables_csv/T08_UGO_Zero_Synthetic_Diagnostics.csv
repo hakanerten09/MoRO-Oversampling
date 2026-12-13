@@ -1,0 +1,3 @@
+ugo_internal_classifier,runs,no_synthetic_runs,mean_synthetic_n
+LogReg,30,15,30.5333333333
+RF,30,13,46.6

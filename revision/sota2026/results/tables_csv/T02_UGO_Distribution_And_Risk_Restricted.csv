@@ -1,0 +1,3 @@
+ugo_internal_classifier,runs,synthetic_zero,mean_synthetic_n,mean_shift_abs,std_shift_abs,geometric_risk_available,geometric_risk_mean_on_generated
+LogReg,30,15,30.5333333333,0.0215789790945,0.0256659791533,15,0.00161290322581
+RF,30,13,46.6,0.0248791177861,0.0253453326635,17,0.00367647058824

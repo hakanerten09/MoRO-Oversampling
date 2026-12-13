@@ -1,0 +1,33 @@
+{
+  "stage3_successful_sota_records": 660,
+  "stage5_sensitivity_default_record_parity": 660,
+  "stage3_stage5_default_max_absolute_diffs": {
+    "f1_macro": 0.0,
+    "accuracy": 0.0,
+    "avg_precision": 0.0,
+    "GeneratedN": 0.0
+  },
+  "stage5_sensitivity_successful_classifier_rows": 2250,
+  "stage5_sensitivity_sampler_config_rows": 950,
+  "stage5_sensitivity_top_level_ok": 800,
+  "stage5_sensitivity_multiclass_ugo_skipped": 20,
+  "stage5_diagnostic_sampler_config_rows": 310,
+  "stage5_diagnostic_five_methods_each_50_folds": true,
+  "stage5_diagnostic_ugo_zero_synthetic_n": 28,
+  "stage5_control_audit_match": "150/150",
+  "numerical30_method_block_count": 420,
+  "binary18_method_block_count": 306,
+  "ugo12_method_block_count": 24,
+  "geometric_risk_dataset_friedman": {
+    "chi2": 27.3846153846154,
+    "p": 1.66186728930423e-05
+  },
+  "leao_vertebra_fold_std_shift_mean": 4.7048362338364464,
+  "leao_other_45_fold_std_shift_mean": 0.1632303433981708,
+  "legacy_paper_rank_warnings": 9,
+  "table4_binary_and_multiclass_method_counts": {
+    "binary": 17,
+    "multiclass": 14
+  },
+  "status": "VALIDATED_WITH_METHODOLOGICAL_LIMITATIONS"
+}
