@@ -214,6 +214,34 @@ revision/
 
 The revision scripts are kept separate from the original benchmark to avoid altering the provenance of the original experimental results.
 
+### 2026 Extension: Recent Journal Oversampling Methods
+
+The 2026 manuscript revision introduces an extended
+experimental comparison with five recent oversampling methods:
+
+- MCSMOTE (2025)
+- VS-SMOTE (2025)
+- GQEO (2025)
+- LEAO (2026)
+- UGO (2026)
+
+The extension provides:
+
+- Matched predictive performance comparisons
+- Friedman and Wilcoxon-Holm statistical tests
+- Stability and worst-fold performance analyses
+- Distributional and geometric-risk diagnostics
+- Computational runtime measurements
+- Hyperparameter sensitivity analyses
+- Reproducible Python and R experiment scripts
+- Validated CSV results and LaTeX tables
+
+The original benchmark implementation remains unchanged.
+
+See [2026 SOTA Extension](revision/sota2026/README.md)
+for the experimental protocol, implementation details,
+limitations, and reproducibility instructions.
+
 ### Revised benchmark
 
 ```text
