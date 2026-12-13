@@ -1,0 +1,433 @@
+{
+  "release_date": "2026-12-13",
+  "additive": true,
+  "file_count": 71,
+  "files": [
+    {
+      "path": "revision/sota2026/.gitignore",
+      "size": 52,
+      "git_blob_sha": "a2bfe2788667af7bdea98cd9fd883dbb63740eaf",
+      "sha256": "a62cb268f74f787e03911dbe97e62ec08d7f6072f65464f887f7850ca3b4f8f1"
+    },
+    {
+      "path": "revision/sota2026/README.md",
+      "size": 8873,
+      "git_blob_sha": "b9d0b6458b5a506daef21b4ce0f3a7de00c0da05",
+      "sha256": "1de3bad9195cd755ce9102a2683563ef89003d3b99263d6bca234ddb14720639"
+    },
+    {
+      "path": "revision/sota2026/analysis/unified_analysis.py",
+      "size": 11786,
+      "git_blob_sha": "071e9bf1038e4fb35c78fb9023ba833535a5aad5",
+      "sha256": "68218e0efb7bbede77a3436e21b66526609b7618818a88b25a03ff61c9816106"
+    },
+    {
+      "path": "revision/sota2026/results/LEAO_Vertebra_Audit.md",
+      "size": 1275,
+      "git_blob_sha": "297639738897bf663535b939a10e2c955d56c324",
+      "sha256": "f4f91bbaa45bb49b7e7f16343320a57b9bea26195a3e48275ebc9c4cb120e2f7"
+    },
+    {
+      "path": "revision/sota2026/results/LEAO_Vertebra_Feature_Evidence.csv",
+      "size": 182,
+      "git_blob_sha": "07b0c03a4bc978e30514c26343a0dfd81e1f83e3",
+      "sha256": "b75959f4c9eb547bc534bc5c175e243638e78325c6965ce784a03e0530fca9f8"
+    },
+    {
+      "path": "revision/sota2026/results/LEAO_Vertebra_Fold_Evidence.csv",
+      "size": 402,
+      "git_blob_sha": "bccf67d8331f86a85d8dffa1c092622c959011c7",
+      "sha256": "2f526300e6c958b745b530b0a11284a3e21ff45bb8d730c343f7e6513f943c10"
+    },
+    {
+      "path": "revision/sota2026/results/MANUSCRIPT_TABLE_MAP.csv",
+      "size": 2956,
+      "git_blob_sha": "adf5badcd8379d9f9756978910e01cd73735fb25",
+      "sha256": "52ebf4a1c44693340d13e4757ed2f7ea8343e915ff3df008fa7422b4e58a509c"
+    },
+    {
+      "path": "revision/sota2026/results/figures/F01_five_methods_mean_F1.png",
+      "size": 46398,
+      "git_blob_sha": "eb4cb8084e7b26f0042f6e6b80ffc98759321a1f",
+      "sha256": "b5da6c9582a979ba03c19763ecfb34898a1896219fdcb1df4eba7e55e28cdc00"
+    },
+    {
+      "path": "revision/sota2026/results/figures/F02_geometric_risk.png",
+      "size": 49692,
+      "git_blob_sha": "5dc838c720cb06b2beb785181747ce007aaa4b10",
+      "sha256": "d7fad7ac579a5b9152c00df750e1560d983d258c5e5a03d411a0a577821b0421"
+    },
+    {
+      "path": "revision/sota2026/results/figures/F03_sensitivity_deltas.png",
+      "size": 90565,
+      "git_blob_sha": "0238b129c8b5d3679b1fa677957da921f582a2b1",
+      "sha256": "e7fbafaf1fd9cda969610122103accdc42a420f8bcfaf506aaad3fb225609076"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/average_rank_report(20260903-202648).csv",
+      "size": 1278,
+      "git_blob_sha": "50c3643eb4d1402bdeae1de62c7e7f02fd95882f",
+      "sha256": "0cb43805089625226e293a12b59bf1ef7a42a36f3ab60ae97994054b750b74e8"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/completed_configs.csv",
+      "size": 74092,
+      "git_blob_sha": "d12e72d35889e72941818b5f241f5d2d2f323f27",
+      "sha256": "3848c158ba8d96e720935af6d69e3d120682ce4344fc017f5acc92bbba1d9b61"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/control_audit.csv",
+      "size": 12143,
+      "git_blob_sha": "c6af24d98643768c19c4f4a1307f7a27fa720f45",
+      "sha256": "28f7486aa9d4fc07f58892032b945bde268897e45a44c7a9d6a2ae8ab8ca4fb3"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/distribution_boundary_folds.csv",
+      "size": 92790,
+      "git_blob_sha": "1526f13ddd2719e3ca764a075c27f44cce46c734",
+      "sha256": "b84a712652e07368e1a54e6e92b8af6e1cecda9a0a38891d036d9fae17d1c01f"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/recent3_resmote_raw_folds.csv",
+      "size": 48375,
+      "git_blob_sha": "1061796114ae2054118bfb887e188ae574cfc6b5",
+      "sha256": "2a8045d6a26cb355fa369ce95b52f3b08f2c25dc2e1617e41a467469ecdd8626"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/results_raw_folds(20260903-202647).csv",
+      "size": 561941,
+      "git_blob_sha": "86d43305da28c32cbe0c09bfacc3f4596587502c",
+      "sha256": "f80f03583c7da1fa74e4fd4208f5306da7a28b799391f9596f7d154638035d3a"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/runtime_corrected_paper_table_20260903-224658.csv",
+      "size": 471,
+      "git_blob_sha": "20473da1ecf1f9e94871c97a5d36e1b3c77118cd",
+      "sha256": "41d8513b70623ce7a6672737421143ea6f86ca23678580a629c60aad8ef555c0"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/sensitivity_by_parameter.csv",
+      "size": 3065,
+      "git_blob_sha": "e32fb06a9595f29efc33d7b6f477cce6343ca8d1",
+      "sha256": "67d9bf595e584f808bf4387a593a69bdc2a02c9c3260e268b3a1799624b80502"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/sensitivity_scores.csv",
+      "size": 304247,
+      "git_blob_sha": "96c81ce43873e817cc0f3dca6f9df04b84c4f192",
+      "sha256": "ed303b3045f9e98f82552f4f79ca2e066f753bb6824d7074986b2f02595f204a"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/sota5_no_resampling_control(1).csv",
+      "size": 10567,
+      "git_blob_sha": "0d4490f483672bb5dffdbc267a977e2742ec9b31",
+      "sha256": "9b1d69f4019990bc49affb810ecbc05670d4f7d966cdb320d3d560a51b6b8df5"
+    },
+    {
+      "path": "revision/sota2026/results/raw_inputs/sota5_raw_folds(3).csv",
+      "size": 313528,
+      "git_blob_sha": "bb035b9e5fe8c5cb07a7a1ebac34c376ca89ca67",
+      "sha256": "0caee6341e55e4c98994c130842dabcb2d766d128bb79c0d6a65b5f3689a357c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D01_All_750_Method_Dataset_Classifier_Blocks.csv",
+      "size": 113576,
+      "git_blob_sha": "3301cd5fdcb1119c2cc456fae75caa8f695b3c5f",
+      "sha256": "610e52afe5be46be62dc340447c34c688af9ee853d5a8b3d06ac381e7d47a59c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D02_Stage3_Stage5_Default_Parity_660.csv",
+      "size": 82527,
+      "git_blob_sha": "c8ab0671b124410e93506a1c7ee640413e457192",
+      "sha256": "ec7f71e22531bad101534eec725dc9ce5e727307398e3941964bbdf8ed5970a2"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D03_Geometric_Risk_Per_Dataset.csv",
+      "size": 1638,
+      "git_blob_sha": "550d5b98121ea31aa481b151c12cad0fe90d1305",
+      "sha256": "e479383281836161138cb9c483bcd5279860412c8ac0de30009e165a73f6ae5b"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D04_LEAO_Distribution_Anomaly_By_Dataset.csv",
+      "size": 653,
+      "git_blob_sha": "f2b73cd05e0064b5f6bc87083c6eb3c591f5a509",
+      "sha256": "21a6346e8a4321ef22f4adf6ecadd08fb52ec8c266ecec1ee596c6cd4185b50a"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D05_Sensitivity_Matched_Fold_Deltas.csv",
+      "size": 239620,
+      "git_blob_sha": "5c310223a76d618689ca34601deb1de5bd3dd4bb",
+      "sha256": "f3d00138be546e96d8cfc02f06d5edb1b68e7e597827c085a4e67b5f86af8371"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D06_Sensitivity_Matched_Block_Deltas.csv",
+      "size": 47461,
+      "git_blob_sha": "961683dd1fa6edfbae551ce495f66ec17996508d",
+      "sha256": "79c9d26a8f9fbe2e9a2aea67e7a9afa34ab11f9ca6c358bca952e50db9e23992"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D07_Legacy_Paper_Table5_vs_AverageRank_Report.csv",
+      "size": 1256,
+      "git_blob_sha": "ba39b1281779046c3d9961493df35b5ef698b4b1",
+      "sha256": "853ea8ea66dfd5dbb19e302daefc6f920770d4c0604c64e3e57b4bc6ab455ccd"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/D08_All_390_Mixed_Historical_Blocks.csv",
+      "size": 30068,
+      "git_blob_sha": "79c48bc41f0ee2221ba8082e18626a6847063785",
+      "sha256": "c09066d8de715514063b38ac3565b1f4f40555b158bd6a7982695b78669a4fb9"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T01_Numeric_Dataset_Metadata_Revised.csv",
+      "size": 288,
+      "git_blob_sha": "e672de2cb97af2362b9c60bff5c5f648274c6e37",
+      "sha256": "63244bfe30e1e31454a668667acab5d874cab8d6a614b5914ed644a8d26eaa4e"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T02_T14_Numeric_Distribution_Boundary_Runtime_50folds.csv",
+      "size": 872,
+      "git_blob_sha": "e2c98a2bc93ef7323dfef59633c5419857bc840b",
+      "sha256": "7ec647157fcec2411f0b7d68a37abd495b9786c02c5d2c30e3aa9ce003cd2dd9"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T02_UGO_Distribution_And_Risk_Restricted.csv",
+      "size": 293,
+      "git_blob_sha": "6c962291048ed53c7ab329084f8fa9f37fa225c8",
+      "sha256": "b8c625abfd80b3ffb14aecbc10cafc6212653a5aee3764a1c2ddb094d5381142"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T03_Mixed_Top2_Historical_Only.csv",
+      "size": 4656,
+      "git_blob_sha": "b3c70ff8de508e88b315d9747a8875f92733e5ba",
+      "sha256": "48b5670c56565a7e87a1ffe0959d76ad265f644238c37d4ab570518ac879aa16"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T04_Numeric_Top2_All_Applicable_30blocks.csv",
+      "size": 8757,
+      "git_blob_sha": "e118f8dd1824cc5927c7062a80c262a17f97877c",
+      "sha256": "abfc4fa561aecb2e17af62e0d5b8b3e0a58d193c39ca00cf71f66c4f938d37d0"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T05_Legacy_20dataset_Average_Rank_From_Source.csv",
+      "size": 1171,
+      "git_blob_sha": "bdbdd4e1d7c92531e300b08dfaf4fcdd4b2096b1",
+      "sha256": "1ef8bd140feb092fbb0d681d5155dd6a7548ce7254ad0f3fa1c2c087fc0f3b73"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T07_Five_Recent_Method_Comparator_Summary.csv",
+      "size": 370,
+      "git_blob_sha": "78ea937d69546773f43c6dab20eb356ec9c0a2db",
+      "sha256": "952fa7f6442927a77b988d5d1abb47d677e2aefafd8a95bce572fa05a10b828f"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T07_T08_Scope_Methods_Performance_Stability.csv",
+      "size": 4279,
+      "git_blob_sha": "d25442e59dd38c2aaa99163566e7395d5eb888db",
+      "sha256": "aa0a7606b650b6fe84aba4337e91744322d43ef6b74ef756810651dd8761f737"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T08_UGO_Zero_Synthetic_Diagnostics.csv",
+      "size": 105,
+      "git_blob_sha": "b383a8dc12ec7184b7757375182b8ae497b3c831",
+      "sha256": "db0c213428799f68ae0e4e52e37c573a04bb59ef18130d704d6bd11545735993"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T09_T11_All_Friedman.csv",
+      "size": 451,
+      "git_blob_sha": "17795ac4d27da319eb6693753493f29abb61525a",
+      "sha256": "6d7fc5ed1d50d667daf8657470551820e57525b7568005ac7697b9944b446dc4"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T09_T11_All_Paired_Wilcoxon_Holm.csv",
+      "size": 7020,
+      "git_blob_sha": "192b142098bf42cea6adb017cc4f98c1a905e824",
+      "sha256": "13a1eae6455230d366b3c3cd6660e14a60d6f47a1f4dbaa3273201e4ac9275c7"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T10_Five_Method_MoRO_Pairwise_At_Two_Units.csv",
+      "size": 615,
+      "git_blob_sha": "33825b9b4ee9d7573fbb22aef4888e341865f93e",
+      "sha256": "adb86aa394b914737a02d15386ae14303b1945a80d97d59e84ee55d02ff2420c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T10_Five_Method_Omnibus_At_Two_Units.csv",
+      "size": 126,
+      "git_blob_sha": "d9d42372d2c9ec2cb806598712fa67ecdff40228",
+      "sha256": "2209082f1db3421e6a26b1e142b34ab2bec8bbbdaab4987b261e19604d8dfa44"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T12_Runtime_Implementation_Level_Diagnostics.csv",
+      "size": 741,
+      "git_blob_sha": "fc808a9702814d2b36fe4b7dfc4196fe1e201bf6",
+      "sha256": "a207c342d27b1639e2f58a7d3f2736e54da53af629b3b0db705059c885507660"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T13_Stability_WorstFold_All_Applicable_Methods.csv",
+      "size": 2755,
+      "git_blob_sha": "43cd3636273048cea65708305fa551b49e8a8c49",
+      "sha256": "bb5483baab131e5ca24fe47528870b305f715fd579816e205728c4dca8401af9"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T14_Boundary_Risk_Dataset_Pairwise.csv",
+      "size": 297,
+      "git_blob_sha": "a9b8113d28a3dafee9e4a25dbe79c4b61af06a99",
+      "sha256": "9b1f925250aa8253b8769f0d2d878aa742f10d3e8862fd4997769ee1d0f1ba20"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T15_MoRO_G_Historical_Parameter_Sensitivity.csv",
+      "size": 2451,
+      "git_blob_sha": "15a6f6da4e66a7988c82a718f704df0b3ab4222c",
+      "sha256": "543fa35a5f29cc5a4f524826dfbb4b33e4f0cf869b1bf65e599b9a4d131ee2a1"
+    },
+    {
+      "path": "revision/sota2026/results/tables_csv/T15_Sensitivity_All_Methods_Default_vs_Alternatives.csv",
+      "size": 2272,
+      "git_blob_sha": "dec2765e2e68ad2cda822274b1e8a86474acfa30",
+      "sha256": "e1a15483a0f72395c635869dcc398c39a3e673b4676b3d14dc93b6c2289d0bf7"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T02_numeric_distribution_and_boundary.tex",
+      "size": 791,
+      "git_blob_sha": "940b972b5a9e11c84d8980fd7c845daa51fcc5f4",
+      "sha256": "818d529ba1673fc245bd913f3767b4c6bbe6e99840bf05cfae60aaa44c79470c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T03_mixed_top2_legacy.tex",
+      "size": 4147,
+      "git_blob_sha": "63b64f9e6ad7ddfab7a06c88256fabd2e2a9bc05",
+      "sha256": "9eb797f8a44210e393c884a8f5a4dc9e639ed6305a9c1952cfffe303149a31ca"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T04_numeric_top2_all_applicable.tex",
+      "size": 4231,
+      "git_blob_sha": "3fc59730446b830fddb4bf6a1d7bc029073d3bb1",
+      "sha256": "7096cac4e0cc316b3232cd88a2ab7333be8d831f28680c706bab5fdf16a56d0c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T06_binary17_performance.tex",
+      "size": 1250,
+      "git_blob_sha": "ed45e6aca2ff85982aa4783b337ee1cd637429c2",
+      "sha256": "d2f4130682916018d4056f816b8ce3eb089c15d22c5a5cc3ff847c0ea6253d2e"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T07_numeric14_performance.tex",
+      "size": 1412,
+      "git_blob_sha": "77be6d2f00a0009ee8c28b0031cca258420ec644",
+      "sha256": "4f3ca6adcc1fcc4d2cb77f2acd33707668d6c24732f67104f25411b75d87e451"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T08_ugo12_performance.tex",
+      "size": 454,
+      "git_blob_sha": "9f93ae16c57110a5ce98260d84fb5a9f8f210454",
+      "sha256": "5455583f9a16f99ec442799000799e39ae40436af43cafb86b5efee6419ab812"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T09_numeric30_paired_tests.tex",
+      "size": 1125,
+      "git_blob_sha": "1e6fe5f0793adde52259fd6e8d8ad6a536f64215",
+      "sha256": "7f9ca40967ff3b0917132bb6596647bc21616273449e625ea031352e8dc2959c"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T10_binary18_paired_tests.tex",
+      "size": 1299,
+      "git_blob_sha": "45dc88b54f6829a8d176740adaeceaabfa87581b",
+      "sha256": "39922fb5735ae6b9b5687775e831fb63ebeba398f7984cf94c2ee7b08e7da6a1"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T11_ugo_paired_tests.tex",
+      "size": 444,
+      "git_blob_sha": "c6b566516f5849203167bfe87525b03199a35c3e",
+      "sha256": "53e5149f6e83c8341303ba44682b36777df61c7b13cadc481d33c6985d5ea592"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T12_implementation_runtimes.tex",
+      "size": 587,
+      "git_blob_sha": "1375a56b0d630bb881a7da8bb89988c58a39879a",
+      "sha256": "c765501942a35021d3a453b162602e3e2e9c5d21a68a993e33096198e35f03a0"
+    },
+    {
+      "path": "revision/sota2026/results/tables_tex/T15_sota_sensitivity.tex",
+      "size": 1473,
+      "git_blob_sha": "a960b2fdab598a007d751c26665dbdcc9515bbae",
+      "sha256": "1339906c59cfbcf3edd51904ab1c448e51643354269107a00f41e0b274525f80"
+    },
+    {
+      "path": "revision/sota2026/results/validation/source_manifest_sha256.csv",
+      "size": 2199,
+      "git_blob_sha": "2f16ce3901e947afe0fdd215aa153110c6cca841",
+      "sha256": "e85f86276b2e49f983089afa13a392a335ba8e8991a6fc39e523319777c74f14"
+    },
+    {
+      "path": "revision/sota2026/results/validation/validation_summary.json",
+      "size": 1152,
+      "git_blob_sha": "0d3741a8ce9643395b3da22e2c1d9cea4fccec33",
+      "sha256": "d1808c07ca5139ce0c5f951997daa4940118985cb10a11547946a71b52a08588"
+    },
+    {
+      "path": "revision/sota2026/stage3/scripts/check_historical_fold_match.py",
+      "size": 2346,
+      "git_blob_sha": "2e1e9da9e5946e8e53a5e537d2ea7adef028aa6a",
+      "sha256": "bb390b5695ab7b1e94a063b788c45a4ef97f47b470781adce86053842143e598"
+    },
+    {
+      "path": "revision/sota2026/stage3/scripts/imbalancekit_bridge.R",
+      "size": 2942,
+      "git_blob_sha": "6a2b8cc9320594407cb01fff6b8282dd45617cd0",
+      "sha256": "d830f92301d1b8390574e3d1d4e13fb73d364dfa6051de5683823bc2d1a94a5a"
+    },
+    {
+      "path": "revision/sota2026/stage3/scripts/run_sota5_experiment.py",
+      "size": 17435,
+      "git_blob_sha": "e1b9b7dc045fd4d0384a61c33090b128e32d12da",
+      "sha256": "4e50ad6e3f2eaf077b325a7c32cf6de7bf926f607bdd96c18f3e97649addbfaf"
+    },
+    {
+      "path": "revision/sota2026/stage5/historical_reference/new_pipeline.py",
+      "size": 56854,
+      "git_blob_sha": "60db149c4bedce2b35988012b3568a730997d328",
+      "sha256": "6116ef7fc716744707d4ad578d7a253a2631822997d90f4642398854ccf49e16"
+    },
+    {
+      "path": "revision/sota2026/stage5/scripts/audit_leao_vertebra.py",
+      "size": 8815,
+      "git_blob_sha": "16338cbc8d9e512345be53eacd65a3dad5908033",
+      "sha256": "9f5e70669cddfed73e351f4b19d1ec9b777524e1cd14cd5c4248d3d250791a95"
+    },
+    {
+      "path": "revision/sota2026/stage5/scripts/diagnostic_metrics.py",
+      "size": 5331,
+      "git_blob_sha": "a869ec3921be377da8a50649c14feb72f2ecb936",
+      "sha256": "a17ce729f0afa918b6327e45854eca59749f1b6a09344c923b7840b51fd04177"
+    },
+    {
+      "path": "revision/sota2026/stage5/scripts/imbalancekit_diagnostics_bridge.R",
+      "size": 6377,
+      "git_blob_sha": "f00782d53ccca4a4ccd0fc246edb3ce6429452e5",
+      "sha256": "05c0a9f8f144d2212d30e0b0c3b17af79ebd0092bee9d35fe646a8cf1666e4a4"
+    },
+    {
+      "path": "revision/sota2026/stage5/scripts/run_extended_diagnostics.py",
+      "size": 22950,
+      "git_blob_sha": "a175a6809df8c53b894d27bd245ca8a08b6078fe",
+      "sha256": "a1e6ba92e56ee73c2a9c5ec656c42674711f8f969d45d5bb2530116ebdd1d687"
+    },
+    {
+      "path": "revision/sota2026/stage5/scripts/summarize_extended_diagnostics.py",
+      "size": 4165,
+      "git_blob_sha": "0088001bd4eb9fadf8f680e04d6ab97665e4600e",
+      "sha256": "26e2015ba13c1f4d45c5b2073cd5af7852aac8e38759f86d4b786d5a10e5fb89"
+    },
+    {
+      "path": "revision/sota2026/stage5/tests/README.md",
+      "size": 192,
+      "git_blob_sha": "cafbf183cb312c8beccd4662c658cd615082b7e2",
+      "sha256": "15f828bc8fcc9e9b59918d22b627ea493ac9f1cc86514bf5dfa025e994f4bc1b"
+    },
+    {
+      "path": "revision/sota2026/stage5/tests/test_diagnostic_metrics.py",
+      "size": 1410,
+      "git_blob_sha": "54c8e3665e00a68efb7d02da752a130bccd3b230",
+      "sha256": "6243e37d3b3628cdf89ec4b4e1eabfe607badabd3d55d0d25db2c5f06d080b7e"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+\begin{table*}[!ht]
+\centering
+\caption{Dataset-level paired Wilcoxon comparisons of MoRO-G with other methods in the specified matched scope. Differences are MoRO-G minus comparator.}
+\label{tbl_final_binary_paired}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Comparator & Delta F1 & W & T & L & Raw p & Holm p \\
+\midrule
+BorderlineSMOTE & 0.010921 & 6 & 0 & 0 & 0.03125 & 0.50000 \\
+SVMSMOTE & 0.006654 & 6 & 0 & 0 & 0.03125 & 0.50000 \\
+RE-SMOTE-2024 & 0.009194 & 6 & 0 & 0 & 0.03125 & 0.50000 \\
+No resampling & 0.002270 & 5 & 0 & 1 & 0.21875 & 1.00000 \\
+SMOTE & 0.004240 & 3 & 0 & 3 & 0.56250 & 1.00000 \\
+ADASYN & 0.004533 & 4 & 0 & 2 & 0.56250 & 1.00000 \\
+KMeansSMOTE & 0.003697 & 4 & 0 & 2 & 0.56250 & 1.00000 \\
+SMOTE+Tomek & 0.003585 & 3 & 0 & 3 & 0.68750 & 1.00000 \\
+SMOTE+ENN & 0.015993 & 5 & 0 & 1 & 0.15625 & 1.00000 \\
+MoRO-G(no\_gate) & 0.005138 & 4 & 1 & 1 & 0.31250 & 1.00000 \\
+SMOTE-IPF & 0.005424 & 3 & 0 & 3 & 0.68750 & 1.00000 \\
+KWSMOTE-2025 & 0.005211 & 4 & 1 & 1 & 0.18750 & 1.00000 \\
+MCSMOTE & 0.001286 & 2 & 0 & 4 & 1.00000 & 1.00000 \\
+VSSMOTE & 0.003956 & 3 & 0 & 3 & 0.68750 & 1.00000 \\
+GQEO & 0.004931 & 4 & 1 & 1 & 0.31250 & 1.00000 \\
+LEAO & 0.003257 & 3 & 0 & 3 & 0.56250 & 1.00000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,7 @@
+scope,unit,n_units,n_methods,friedman_chi2,friedman_p
+numeric_30_old_plus_sota4,dataset_classifier,30,14,56.0886151998,2.60020927031e-07
+numeric_30_old_plus_sota4,dataset,10,14,25.7047409041,0.0186203600089
+binary_18_old_plus_recent3_plus_sota4,dataset_classifier,18,17,45.6292945002,0.00011107626298
+binary_18_old_plus_recent3_plus_sota4,dataset,6,17,25.3172031987,0.064425124259
+ugo_12_matched,dataset_classifier,12,2,,
+ugo_12_matched,dataset,6,2,,

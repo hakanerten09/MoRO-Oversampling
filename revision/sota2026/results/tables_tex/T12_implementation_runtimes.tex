@@ -1,0 +1,19 @@
+\begin{table}[!ht]
+\centering
+\caption{Sampler-only implementation-level runtimes from diagnostic runs; Python and R implementations are not algorithmically language-normalized.}
+\label{tbl_final_runtime_diagnostics}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Method & Folds & Mean (s) & Median (s) & Max (s) \\
+\midrule
+GQEO & 50 & 0.137 & 0.100 & 0.460 \\
+LEAO & 50 & 2.444 & 1.035 & 16.270 \\
+MCSMOTE & 50 & 0.298 & 0.030 & 3.480 \\
+MoRO-G & 50 & 3.065 & 0.243 & 37.736 \\
+VSSMOTE & 50 & 0.024 & 0.020 & 0.420 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

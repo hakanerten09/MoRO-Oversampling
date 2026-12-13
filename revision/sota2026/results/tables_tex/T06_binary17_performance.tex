@@ -1,0 +1,31 @@
+\begin{table}[!ht]
+\centering
+\caption{Binary numerical subset: 17 methods compared on 18 matched dataset--classifier blocks.}
+\label{tbl_final_binary17}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Method & F1-macro & Accuracy & AP & Mean rank \\
+\midrule
+MoRO-G & 0.859605 & 0.873225 & 0.904654 & 6.250 \\
+MCSMOTE & 0.858318 & 0.870966 & 0.903594 & 7.139 \\
+No resampling & 0.857334 & 0.878168 & 0.904162 & 7.972 \\
+LEAO & 0.856348 & 0.869355 & 0.903133 & 6.639 \\
+SMOTE+Tomek & 0.856020 & 0.870105 & 0.901933 & 7.722 \\
+KMeansSMOTE & 0.855907 & 0.874359 & 0.901506 & 8.250 \\
+VSSMOTE & 0.855648 & 0.869455 & 0.905279 & 7.278 \\
+SMOTE & 0.855365 & 0.869498 & 0.902503 & 8.722 \\
+ADASYN & 0.855071 & 0.866843 & 0.901625 & 9.333 \\
+GQEO & 0.854673 & 0.869009 & 0.903259 & 8.750 \\
+MoRO-G(no\_gate) & 0.854466 & 0.868660 & 0.901159 & 9.722 \\
+KWSMOTE-2025 & 0.854394 & 0.868737 & 0.904341 & 9.167 \\
+SMOTE-IPF & 0.854180 & 0.868188 & 0.903602 & 9.083 \\
+SVMSMOTE & 0.852951 & 0.866187 & 0.904554 & 9.389 \\
+RE-SMOTE-2024 & 0.850411 & 0.863675 & 0.905305 & 11.833 \\
+BorderlineSMOTE & 0.848684 & 0.861408 & 0.900804 & 13.333 \\
+SMOTE+ENN & 0.843612 & 0.853702 & 0.896230 & 12.417 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

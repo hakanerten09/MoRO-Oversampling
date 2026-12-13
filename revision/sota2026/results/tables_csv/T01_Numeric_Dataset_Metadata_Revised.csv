@@ -1,0 +1,11 @@
+dataset,openml_id,n_samples,n_features,n_classes
+banknote-authentication,1462,1372,4,2
+diabetes,37,768,8,2
+ecoli,40671,327,7,5
+glass,41,214,9,6
+heart-statlog,53,270,13,2
+page-blocks,30,5473,10,5
+parkinsons,1488,195,22,2
+vehicle,54,846,18,4
+vertebra-column,1524,310,6,2
+wdbc,1510,569,30,2

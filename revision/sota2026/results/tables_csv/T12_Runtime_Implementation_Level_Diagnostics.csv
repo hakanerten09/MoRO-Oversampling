@@ -1,0 +1,8 @@
+method,count,mean,median,std,min,max,scope
+GQEO,50,0.1368,0.1,0.107484028239,0.02,0.46,"10 numeric datasets, 50 folds per method"
+LEAO,50,2.4444,1.035,4.00685288485,0.31,16.27,"10 numeric datasets, 50 folds per method"
+MCSMOTE,50,0.2978,0.03,0.779136858901,0,3.48,"10 numeric datasets, 50 folds per method"
+MoRO-G,50,3.06493106198,0.242564249784,8.70660215968,0.0299410000443,37.7362841996,"10 numeric datasets, 50 folds per method"
+VSSMOTE,50,0.0238,0.02,0.0591052330291,0,0.42,"10 numeric datasets, 50 folds per method"
+UGO (LogReg),30,0.07,0.075,0.0352332131709,0.03,0.13,"6 binary datasets, 30 folds per internal classifier"
+UGO (RF),30,0.449666666667,0.295,0.389557514972,0.12,1.59,"6 binary datasets, 30 folds per internal classifier"

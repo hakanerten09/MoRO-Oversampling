@@ -1,0 +1,32 @@
+\begin{table*}[!ht]
+\centering
+\caption{One-factor-at-a-time parameter sensitivity; deltas are relative to the same method default, with dataset-level Wilcoxon-Holm.}
+\label{tbl_final_sensitivity}
+\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Setting & F1-macro & Delta F1 & Wilcoxon p & Holm p \\
+\midrule
+GQEO & default & 0.816696 & 0.000000 & -- & -- \\
+GQEO & k\_7 & 0.818845 & 0.002150 & 0.6953 & 1.0000 \\
+GQEO & no\_planarity & 0.816858 & 0.000163 & 1.0000 & 1.0000 \\
+LEAO & default & 0.819771 & 0.000000 & -- & -- \\
+LEAO & iters\_25 & 0.819755 & -0.000016 & 1.0000 & 1.0000 \\
+LEAO & iters\_75 & 0.819771 & 0.000000 & 1.0000 & 1.0000 \\
+LEAO & prob\_logistic & 0.815528 & -0.004243 & 0.1309 & 1.0000 \\
+MCSMOTE & default & 0.817986 & 0.000000 & -- & -- \\
+MCSMOTE & thresh\_0.05 & 0.816651 & -0.001336 & 0.1934 & 1.0000 \\
+MCSMOTE & thresh\_0.20 & 0.816854 & -0.001133 & 0.6250 & 1.0000 \\
+UGO & default & 0.858052 & 0.000000 & -- & -- \\
+UGO & generate\_0.05 & 0.855991 & -0.002061 & 0.6250 & 1.0000 \\
+UGO & generate\_0.20 & 0.854496 & -0.003557 & 0.3125 & 1.0000 \\
+UGO & sampling\_0.30 & 0.857702 & -0.000351 & 0.8750 & 1.0000 \\
+UGO & sampling\_0.70 & 0.857043 & -0.001010 & 1.0000 & 1.0000 \\
+VSSMOTE & default & 0.820170 & 0.000000 & -- & -- \\
+VSSMOTE & k1\_0\_smote\_like & 0.816615 & -0.003555 & 0.1484 & 1.0000 \\
+VSSMOTE & k1\_3 & 0.822892 & 0.002722 & 0.2500 & 1.0000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}
